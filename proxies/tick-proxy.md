@@ -63,4 +63,4 @@ raw titles accepted, bodies mangled         task-move, project-create)
 ## 📚 References
 
 - Full catalog: `tick-proxy do --help` · per-action docs: `tick-proxy do <action> --help`
-- Spec (auth levels V1/V2, HITL matrix): `~/KpihX-Labs/Proxies/tick-proxy/CONTRACT.md`
+- Spec (auth levels V1/V2, HITL matrix): `~/Labs/KpihX-Labs/Proxies/tick-proxy/CONTRACT.md`

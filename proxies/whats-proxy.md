@@ -62,4 +62,4 @@ receipt semantics tribal knowledge        receipt caveats in --help
 
 - Full catalog: `whats-proxy do --help` · per-action docs: `whats-proxy do <action> --help`
 - Live validation (needs a physical phone): `bun run scripts/live.ts --to <phone>`
-- Spec: `~/KpihX-Labs/Proxies/whats-proxy/CONTRACT.md`
+- Spec: `~/Labs/KpihX-Labs/Proxies/whats-proxy/CONTRACT.md`

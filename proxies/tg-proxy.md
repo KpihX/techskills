@@ -78,4 +78,4 @@ manual token copy     ─┘   copy-paste     bot-send (as bot), tokens auto-app
 
 - Full catalog: `tg-proxy do --help` · per-action docs: `tg-proxy do <action> --help`
 - Escape hatch: `tg-proxy do raw` (mtproto/botapi/bf gateway, HITL-gated)
-- Spec: `~/KpihX-Labs/Proxies/tg-proxy/CONTRACT.md`
+- Spec: `~/Labs/KpihX-Labs/Proxies/tg-proxy/CONTRACT.md`

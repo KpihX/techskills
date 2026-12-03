@@ -70,4 +70,4 @@ sessions die silently                     extension bridge for what CDP can't
 ## 📚 References
 
 - Full catalog: `browser-proxy do --help` · per-action payloads + 3 examples each: `browser-proxy do <action> --help`
-- Spec: `~/KpihX-Labs/Proxies/browser-proxy/CONTRACT.md`
+- Spec: `~/Labs/KpihX-Labs/Proxies/browser-proxy/CONTRACT.md`

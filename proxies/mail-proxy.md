@@ -60,4 +60,4 @@ send-as confusion                   mandatory account_id, bounce probes,
 ## 📚 References
 
 - Full catalog: `mail-proxy do --help` · per-action docs: `mail-proxy do <action> --help`
-- Spec: `~/KpihX-Labs/Proxies/mail-proxy/CONTRACT.md` · skill: `k-mail` (sole transport)
+- Spec: `~/Labs/KpihX-Labs/Proxies/mail-proxy/CONTRACT.md` · skill: `k-mail` (sole transport)

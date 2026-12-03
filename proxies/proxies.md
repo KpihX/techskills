@@ -89,5 +89,5 @@ The proxies didn't just port the MCPs — they fixed them. TickTick's silently-i
 ## 📚 References
 
 - Sources: [GitHub kpihx-labs](https://github.com/kpihx-labs) · [GitLab kpihx-labs/proxies](https://gitlab.com/kpihx-labs/proxies)
-- Local checkouts: `~/KpihX-Labs/Proxies/<proxy>/` (`CONTRACT.md` = authoritative spec per proxy)
+- Local checkouts: `~/Labs/KpihX-Labs/Proxies/<proxy>/` (`CONTRACT.md` = authoritative spec per proxy)
 - This whole section was generated from live binaries: `<proxy> admin --help`, `<proxy> do --help`, `<proxy> do <action> --help` on every action.

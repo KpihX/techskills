@@ -50,4 +50,4 @@ media uploads by hand               pipelines hidden, raw hatch open
 
 - Full catalog: `link-proxy do --help` · per-action docs: `link-proxy do <action> --help`
 - Token: `~/.config/link-proxy/token.json` (0600) · `admin auth logout` clears it (HITL)
-- Spec: `~/KpihX-Labs/Proxies/link-proxy/CONTRACT.md`
+- Spec: `~/Labs/KpihX-Labs/Proxies/link-proxy/CONTRACT.md`
