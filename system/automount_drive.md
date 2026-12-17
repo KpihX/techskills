@@ -1,6 +1,6 @@
 # 💾 Universal Auto-Mount for External Disks
 
-I was hitting a classic friction point on my workstation: every time I plugged in my **KpihX-Backup** drive, I had to manually click its icon in the file manager for it to actually mount. 
+I was hitting a classic friction point on my workstation: every time I plugged in my **KpihX-Datas** drive, I had to manually click its icon in the file manager for it to actually mount. 
 
 The problem? My automated backup scripts (running at 22:00) don't have fingers to click icons. They just saw a missing drive and failed. 
 
@@ -23,7 +23,7 @@ We want to flip the script. Instead of waiting for a click, we want the system t
                                                       │
                                                       ▼
                       ┌────────────────────────────────────────────────┐
-                      │  🔍 Watcher: /media/kpihx/KpihX-Backup         │
+                      │  🔍 Watcher: /media/kpihx/KpihX-Datas         │
                       │  (Empty folder acting as a sensor/trap)        │
                       └────────────────────────────────────────────────┘
                                         │
@@ -49,14 +49,14 @@ ls -l /dev/disk/by-uuid/ | grep sda1
 lsblk -f
 ```
 
-Example result: `05e59157-6516-473c-bc33-d486ee1327bb`
+Example result: `FB3F-DE07` (exFAT volume UUID — `lsblk -f` or `blkid` shows it)
 
 ### 2. Create a Permanent Home
 For `systemd` to place its "sensor", the directory must exist and be static.
 
 ```bash
-sudo mkdir -p /media/kpihx/KpihX-Backup
-sudo chown $USER:$USER /media/kpihx/KpihX-Backup
+sudo mkdir -p /media/kpihx/KpihX-Datas
+sudo chown $USER:$USER /media/kpihx/KpihX-Datas
 ```
 
 > [!IMPORTANT]
@@ -72,7 +72,7 @@ sudo nano /etc/fstab
 
 Add this line at the bottom:
 ```text
-UUID=YOUR_UUID_HERE /media/kpihx/KpihX-Backup ext4 nosuid,nodev,nofail,x-systemd.automount,x-gvfs-show 0 2
+UUID=YOUR_UUID_HERE /media/kpihx/KpihX-Datas exfat nosuid,nodev,nofail,uid=1000,gid=1000,fmask=0022,dmask=0022,iocharset=utf8,x-systemd.automount,x-gvfs-show 0 0
 ```
 
 **Key Options:**
@@ -93,7 +93,7 @@ sudo systemctl daemon-reload
 
 1. Unmount the disk if it's there.
 2. Unplug and replug the disk.
-3. Open a terminal and run `ls /media/kpihx/KpihX-Backup`.
+3. Open a terminal and run `ls /media/kpihx/KpihX-Datas`.
 
 | Before Access | After `ls` |
 | :--- | :--- |
